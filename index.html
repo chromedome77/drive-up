@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drive Up</title>
+<meta name="description" content="A personal tool that uploads files its owner makes to the owner's own Google Drive.">
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf8;--ink:#22201d;--soft:#625c54;--line:#ddd6cc;--link:#8a3d17}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1917;--ink:#f1ece5;--soft:#b4aca1;--line:#3a3531;--link:#f0a47c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,sans-serif}
+main{max-width:38rem;margin:0 auto;padding:12vh 24px 15vh}
+h1{font-size:2.6rem;line-height:1.1;margin:0 0 .6rem;letter-spacing:-.02em}
+h2{font-size:1.3rem;margin:3rem 0 .5rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.lead{font-size:1.2rem;color:var(--soft);margin:0}
+li{margin:.4rem 0} ul{padding-left:1.2rem} a{color:var(--link)}
+</style>
+</head>
+<body>
+<main>
+<h1>Drive Up</h1>
+<p class="lead">A small command-line tool that uploads files its owner makes to the owner's own Google Drive.</p>
+<p>It is a personal tool for one person. It isn't offered as a service, and there is nothing to sign up for.</p>
+
+<h2 id="privacy">Privacy policy</h2>
+<p>Drive Up asks Google for one permission, <code>drive.file</code>. With it, the tool can only see and change files that it uploaded itself. It can't see anything else in the Drive.</p>
+<ul>
+<li><strong>What it uses:</strong> the names, sizes and checksums of the files it uploaded, and the email address and free space of the signed-in account, which it shows on the owner's screen.</li>
+<li><strong>Where data goes:</strong> files go straight from the owner's computer to Google Drive. No other server is involved.</li>
+<li><strong>What is collected or shared:</strong> nothing. There are no analytics, no ads and no selling of data. Data is not used to train AI models.</li>
+<li><strong>What is stored:</strong> Google's sign-in key, in a private file on the owner's computer.</li>
+<li><strong>How to end access:</strong> run <code>drive-up disconnect</code>, or remove Drive Up at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Uploaded files stay in the Drive until the owner deletes them.</li>
+</ul>
+<p>Last updated 30 December 2026.</p>
+</main>
+</body>
+</html>
